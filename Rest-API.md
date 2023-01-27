@@ -1,5 +1,3 @@
-# REST API
-
 Things to know:
 - For responses, `...` is not valid JSON, it indicates there are more results not shown to simplify output.
 - For responses, the data is filler data, 0 means the data is of type `Number` while `""` means
