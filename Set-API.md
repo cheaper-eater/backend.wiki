@@ -44,4 +44,4 @@ fetch(url, options)
 ```
 
 ## Response Example
- - Nothing is returned other than cookies 
+ - The response is empty. Cookies with the `Set-Cookie` header are returned and set in the browser. Those cookies are used for all subsequent search requests to obtain results for the set location.
