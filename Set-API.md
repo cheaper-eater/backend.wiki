@@ -1,7 +1,8 @@
 - The set API endpoint can be used to set values in the backend or retrieve data to be set in the frontend in the form of cookies.
 
 # location
-  - Set Postmates location to be used for searching. This endpoint does not return anything, but sets a cookie with the Postmates location data that must be sent back in a call's header to make use of that location for search results.
+  - Wraps Postmate's set location API.
+  - Set location to be used for searching. This endpoint does not return anything, but sets a cookie with the Postmates location data that must be sent back in a call's header to make use of that location for search results.
 
 ## Usage Example
 ```javascript
