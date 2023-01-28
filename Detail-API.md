@@ -13,12 +13,10 @@ const options = {
   method: "GET",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
-    locationData: {
-      id: "c2523974-0f10-358d-8de9-8de58a6abcd1",
-      provider: "uber_places",
-      addressLine1: "Los Angeles International Airport (LAX)",
-      addressLine2: "1 World Way, Los Angeles",
-    },
+    id: "c2523974-0f10-358d-8de9-8de58a6abcd1",
+    provider: "uber_places",
+    addressLine1: "Los Angeles International Airport (LAX)",
+    addressLine2: "1 World Way, Los Angeles",
   }),
 };
 
