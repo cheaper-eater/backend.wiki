@@ -11,7 +11,6 @@ const options = {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
-    locationDetails: {
       address: {
         address1: "Los Angeles International Airport (LAX)",
         address2: "1 World Way, Los Angeles",
@@ -34,7 +33,6 @@ const options = {
         postalCode: "90045",
       },
       originType: "user_autocomplete",
-    },
   }),
 };
 
