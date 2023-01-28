@@ -2,7 +2,7 @@
 
 # location
   - Wraps Postmate's set location API.
-  - Set location to be used for searching. This endpoint does not return anything, but sets a cookie with the Postmates location data that must be sent back in a call's header to make use of that location for search results.
+  - Set location to be used for searching. This endpoint does not return anything, but sets a cookie in the browser with the location data.
 
 ## Usage Example
 ```javascript
