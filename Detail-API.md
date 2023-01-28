@@ -55,3 +55,5 @@ fetch(url, options)
   "originType": "user_autocomplete"
 }
 ```
+
+The response above can be passed to `/set/location` to set the location for the current session. After the location has been set, the `/search` api can be called to obtain results in a specific location.
