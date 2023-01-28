@@ -1,7 +1,7 @@
 - Do not use this endpoint for auto-completing search results, use the autocomplete search endpoint
   instead (not yet completed).
 
-### Usage example
+# Usage example
 ```javascript
 const options = {
   method: "GET",
@@ -19,7 +19,7 @@ fetch("localhost:8000/api/search", options)
   .catch((err) => console.error(err));
 ```
 
-### Response example
+# Response example
 ```json
 [
   {
@@ -41,7 +41,7 @@ fetch("localhost:8000/api/search", options)
 ]
 ```
 
-### Notes
+# Notes
 - Errors that take place will replace the `stores` array with an `errors` object, an example can
   be found below:
   ```json
