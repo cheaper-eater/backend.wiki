@@ -75,8 +75,7 @@ fetch("localhost:8000/api/search", options)
       - Query both Web and Mobile endpoints and merge the data (this could be seen as a lot of queries to the Doordash API, resulting in their servers rate limiting us)
       - Make another call to get detailed information for all restaurants (same potential issue as above)
       - Pull the location data from another source like google maps API or something similar. 
-- The following maps the supported JSON search parameters to each service. As APIs
-  continue to be developed, more parameters will be supported.
+- The following maps the supported search parameters to each service. As APIs continue to be developed, more parameters will be supported.
 
   | Service         | query   | location | 
   | ----------------|---------|----------|
