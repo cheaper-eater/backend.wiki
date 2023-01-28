@@ -1,5 +1,4 @@
-- Do not use this endpoint for auto-completing search results, use the autocomplete search endpoint
-  instead (not yet completed).
+- Do not use this endpoint for auto-completing search results, use the autocomplete search endpoint instead: `/autocomplete/search`.
 - Location should be set prior to making a requests to the search API endpoint. See the `/set/location` API endpoint for more information
 
 # Usage example
