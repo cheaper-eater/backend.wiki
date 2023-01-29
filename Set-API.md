@@ -11,6 +11,7 @@ const url = "http://localhost:8000/api/set/location";
 const options = {
   method: "POST",
   headers: { "Content-Type": "application/json" },
+  credentials: "include",
   body: JSON.stringify({
     address: {
       address1: "Los Angeles International Airport (LAX)",
