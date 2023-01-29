@@ -10,7 +10,7 @@
 const url = "http://localhost:8000/api/detail/location";
 
 const options = {
-  method: "GET",
+  method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
     id: "c2523974-0f10-358d-8de9-8de58a6abcd1",
