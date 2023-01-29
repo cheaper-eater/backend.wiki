@@ -4,7 +4,7 @@
 # Usage example
 ```javascript
 const options = {
-  method: "GET",
+  method: "POST",
   headers: {
     "Content-Type": "application/json",
   },
