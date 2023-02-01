@@ -58,4 +58,34 @@ fetch(url, options)
 - The above data can be passed into the `detail/location` api endpoint to get more detailed information about a location such as latitude and longitude info.
 
 # Autocomplete Search
-  - Not yet implemented
+## Usage Example
+```javascript
+const url = "http://localhost:8000/api/autocomplete/search";
+
+const options = {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: '{"query":"pizz"}',
+};
+
+fetch(url, options)
+  .then((res) => res.json())
+  .then((json) => console.log(json))
+  .catch((err) => console.error("error:" + err));
+```
+
+## Response Example
+```json
+[
+  {
+    "uuid": "72a3b19e-d91b-4ddd-8524-47f4df6f0e8e",
+    "title": "Borgata Pizza Cafe",
+    "image": "https://d1ralsognjng37.cloudfront.net/7ed5c1fa-e95c-4ed7-bb86-44ac815acd6f.jpeg"
+  },
+  {
+    "uuid": "d1f32844-e38a-46c0-a045-5b3992223a1f",
+    "title": "Donatos Pizza (Mill Run)",
+    "image": "https://tb-static.uber.com/prod/image-proc/processed_images/edc3195c76c33da87ba6845b3b0e548b/820883a48567670acbd720bc76391291.jpeg"
+  }
+]
+```
