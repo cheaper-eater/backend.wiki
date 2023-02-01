@@ -58,7 +58,7 @@ fetch(url, options)
 - The above data can be passed into the `detail/location` api endpoint to get more detailed information about a location such as latitude and longitude info.
 
 # Autocomplete Search
-The autocomplete location API wraps Postmates's/UberEats' Web autocomplete search API
+The autocomplete location API wraps Postmates's/UberEats' Web autocomplete search API. Location cookies required before performing a search. See `api/set/location` for more information.
 
 ## Usage Example
 ```javascript
@@ -66,6 +66,7 @@ const url = "http://localhost:8000/api/autocomplete/search";
 
 const options = {
   method: "POST",
+  credentials: "include",
   headers: { "Content-Type": "application/json" },
   body: '{"query":"pizz"}',
 };
