@@ -90,6 +90,7 @@ fetch(url, options)
 ```
 
 - The above response example has been truncated.
+- Time data for stores are different for all services and there does not seem to be a common format.
 - Grhubhub responses also include fee information.
 
 # Location
