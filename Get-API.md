@@ -28,9 +28,7 @@ fetch(url, options)
 
 ```javascript
 {
-
-***
-"stores": [***
+> "stores": [
 		{
 			"id": "297343",
 			"title": "Benny's Tacos & Chicken Rotisserie Los Angeles",
