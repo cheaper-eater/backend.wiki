@@ -1,7 +1,7 @@
 
 - The detail API endpoint can be used to get more detailed information for different subject matters such as restaurants and locations. The endpoint follows the format `detail/{subjectMatter}`. Ex: `detail/restaurant` to get detailed info about a specific restaurant or `detail/location` to get specific location about a location such as latitude and longitude data
 
-# Restaurant
+# Store
 ## Usage Example:
 ```javascript
 const url = "http://localhost:8000/api/detail/store";
