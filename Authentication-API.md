@@ -6,7 +6,7 @@ fetch("http://localhost:8000/api/auth/register", {
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
     username: "username",
-    email: "username@domain.com,
+    email: "username@domain.com",
     password: "password",
   }),
 })
