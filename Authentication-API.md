@@ -1,9 +1,3 @@
-Note: These responses can also return errors, in the format of 
-
-```json
-{"error": "error information"}
-```
-
 # Register an account
 ## Request
 ```javascript
