@@ -11,6 +11,7 @@ const options = {
   credentials: "include",
   body: JSON.stringify({
     query: "pizza",
+    cookies: {..., "uev2.loc": ""}
   }),
 };
 
@@ -19,6 +20,8 @@ fetch("localhost:8000/api/search", options)
   .then((response) => console.log(response))
   .catch((err) => console.error(err));
 ```
+
+Note: for the `cookies` object, `...` means other cookies, note that the uev2.loc cookie is required to be part of those cookies. These cookies can be obtained from the `/set/location` API.
 
 # Response example
 ```json
