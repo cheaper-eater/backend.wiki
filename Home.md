@@ -6,3 +6,8 @@ Things to know:
   websites while monitoring the network tab in Chrome dev tools show the API endpoints have the
   same names. Additionally, the data returned is the same both on the website and with the 
   returned JSON data.
+- These responses can also return errors, in the format of 
+
+```json
+{"error": "error information"}
+```
