@@ -49,4 +49,4 @@ fetch(url, options)
 ```
 {"cookies": ...}
 ```
-- The response returns object of cookies that can be used in both mobile and web API calls to retrieve search data for a specific location. See `/api/search` for more information.
+- The response returns object of cookies from delivery services (ie. Postmates) that can be used in both mobile and web API calls to retrieve search data for a specific location. See `/api/search` for more information.
