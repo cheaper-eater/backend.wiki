@@ -68,7 +68,7 @@ const options = {
   method: "POST",
   credentials: "include",
   headers: { "Content-Type": "application/json" },
-  body: '{"query":"pizz"}',
+  body: '{"query":"pizz", cookies: {..., uev2.loc}}',
 };
 
 fetch(url, options)
@@ -76,6 +76,8 @@ fetch(url, options)
   .then((json) => console.log(json))
   .catch((err) => console.error("error:" + err));
 ```
+
+Note: for the `cookies` object, `...` means other cookies, note that the uev2.loc cookie is required to be part of those cookies. These cookies can be obtained from the `/set/location` API.
 
 ## Response Example
 ```json
