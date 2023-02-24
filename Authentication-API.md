@@ -1,3 +1,9 @@
+Note: These responses can also return errors, in the format of 
+
+```json
+{"error": "error information"}
+```
+
 # Register an account
 ## Request
 ```javascript
@@ -18,12 +24,6 @@ fetch("http://localhost:8000/api/auth/register", {
 ## Response
 ```json
 {"message": "account created"}
-```
-
-Responses also return errors, in the format of 
-
-```json
-{"error": "error information"}
 ```
 
 # Login
