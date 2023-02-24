@@ -68,7 +68,7 @@ const options = {
   method: "POST",
   credentials: "include",
   headers: { "Content-Type": "application/json" },
-  body: '{"query":"pizz", cookies: {..., uev2.loc}}',
+  body: '{"query":"pizz", cookies: {..., "uev2.loc":""}}',
 };
 
 fetch(url, options)
