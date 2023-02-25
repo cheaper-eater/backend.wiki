@@ -126,9 +126,10 @@ fetch("http://localhost:8000/api/auth/resetAccountPassword", {
   method: "POST",
   headers: {'Content-Type': 'application/json'},
   body: JSON.stringify(
-    {"passwordResetToken": "passwordResetToken",
-     "newPassword": "newPassword",
-     "userId": "userId"
+    {
+       "passwordResetToken": "passwordResetToken",
+       "newPassword": "newPassword",
+       "userId": "userId"
     }
   ),
 })
