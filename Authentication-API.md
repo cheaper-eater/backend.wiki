@@ -95,5 +95,49 @@ to regain access.
 }
 ```
 
+# Request Password Reset
 
+## Request
+```javascript
+fetch("http://localhost:8000/api/auth/requestPasswordReset", {
+  method: "POST",
+  headers: {'Content-Type': 'application/json'},
+  body: JSON.stringify(
+     {"email":"email@domain.com"}
+  ),
+})
+  .then((res) => res.json())
+  .then((json) => console.log(json))
+  .catch((err) => console.error("error:" + err));
+```
 
+## Response
+```json
+none
+```
+
+- This enpoint sends the account owner an email with a link to reset their password. The link includes a password reset token called `token` and a user id belonging to the account owner's account. This information can be used to reset the account's password using the `/auth/resetAccountPassword` endpoint.
+
+# Reset Account Password
+
+## Request
+```javascript
+fetch("http://localhost:8000/api/auth/requestPasswordReset", {
+  method: "POST",
+  headers: {'Content-Type': 'application/json'},
+  body: JSON.stringify(
+    {"passwordResetToken": "passwordResetToken",
+     "newPassword": "newPassword",
+     "userId": "userId"
+    }
+  ),
+})
+  .then((res) => res.json())
+  .then((json) => console.log(json))
+  .catch((err) => console.error("error:" + err));
+```
+
+## Response
+```json
+none
+```
