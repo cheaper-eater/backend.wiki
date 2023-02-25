@@ -122,7 +122,7 @@ none
 
 ## Request
 ```javascript
-fetch("http://localhost:8000/api/auth/requestPasswordReset", {
+fetch("http://localhost:8000/api/auth/resetAccountPassword", {
   method: "POST",
   headers: {'Content-Type': 'application/json'},
   body: JSON.stringify(
@@ -136,6 +136,8 @@ fetch("http://localhost:8000/api/auth/requestPasswordReset", {
   .then((json) => console.log(json))
   .catch((err) => console.error("error:" + err));
 ```
+
+- `passwordResetToken` and `userId` can be obtained using the `/auth/requestPasswordReset` endpoint.
 
 ## Response
 ```json
