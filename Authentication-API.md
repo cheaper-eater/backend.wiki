@@ -117,7 +117,7 @@ none
 ```
 
 - This enpoint sends the account owner an email with a link to reset their password. The link includes a password reset token called `token` and a user id belonging to the account owner's account. This information can be used to reset the account's password using the `/auth/resetAccountPassword` endpoint.
-- Password reset tokens expire after 1 hour.
+- Password reset tokens expire after 1 hour, or when the password is reset; whichever happens first.
 
 # Reset Account Password
 
