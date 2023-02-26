@@ -145,3 +145,27 @@ fetch("http://localhost:8000/api/auth/resetAccountPassword", {
 ```json
 none
 ```
+
+# Verify Account Email
+## Request
+```javascript
+fetch("http://localhost:8000/api/auth/verifyAccountEmail", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    "verifyAccountEmailToken": "token",
+    "userId": "id"
+  }),
+})
+  .then((res) => res.json())
+  .then((json) => console.log(json))
+  .catch((err) => console.error("error:" + err));
+```
+
+- `verifyAccountEmailToken` and `userId` can be acquired from the user email sent to the user upon registration
+- Note: a `verifyAccountEmailToken` is only valid for 1 hour or until the user verifies their account; whichever happens first.
+
+## Response
+```json
+none
+```
