@@ -15,6 +15,8 @@ fetch("http://localhost:8000/api/auth/register", {
   .catch((err) => console.error("error:" + err));
 ```
 
+- Upon successful registration, a user will receive an email to verify their account.
+
 ## Response
 ```json
 {"message": "account created"}
