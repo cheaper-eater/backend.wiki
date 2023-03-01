@@ -53,15 +53,19 @@ fetch("http://localhost:8000/api/auth/login", {
 fetch("http://localhost:8000/api/auth/logout", {
   method: "POST",
   headers: {
-    Authorization: "Bear JWTAccessToken" 
-  }
+    Authorization: "Bear JWTAccessToken",
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify({
+    refreshToken: "JWTRefreshToken",
+  }),
 })
   .then((res) => res.json())
   .then((json) => console.log(json))
   .catch((err) => console.error("error:" + err));
 ```
 
-- The `JWTAccessToken` can be obtained from the `/auth/login` API endpoint or the `/aut/refreshToken` API endpoint
+- The `JWTAccessToken` and `JWTRefreshToken` can be obtained from the `/auth/login` API endpoint or the `/aut/refreshToken` API endpoint
 
 ## Response
 ```json
