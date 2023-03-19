@@ -1,5 +1,5 @@
 
-- The detail API endpoint can be used to get more detailed information for different subject matters such as restaurants and locations. The endpoint follows the format `detail/{subjectMatter}`. Ex: `detail/restaurant` to get detailed info about a specific restaurant or `detail/location` to get specific location about a location such as latitude and longitude data
+- The detail API endpoint can be used to get more detailed information for different subject matters such as restaurants and locations. The endpoint follows the format `detail/{subjectMatter}`. Ex: `detail/restaurant` to get detailed info about a specific restaurant or `detail/location` to get specific information about a location such as latitude and longitude data
 
 # Store
 ## Usage Example:
