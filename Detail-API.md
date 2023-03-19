@@ -11,9 +11,13 @@ const options = {
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({
     {
-      storeId: "cd547c09-4028-479c-8bc6-3b4325b12d12",
-      service: "postmates"
-    }
+    "serviceIds": {
+        "postmates": "232db0de-74ff-4110-85fa-67ed826a0ff7",
+        "grubhub": "3239992",
+        "doordash": null
+    },
+    "page": 3
+}
   }),
 };
 
